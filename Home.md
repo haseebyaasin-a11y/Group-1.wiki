@@ -6,3 +6,5 @@
  - [Risks & Constraints](./Design#risks--constraints)
  ## Proposal
  - Placeholder (Week 6)
+ ## Working Agreements
+ - [Working Agreements](Working-Agreements)
